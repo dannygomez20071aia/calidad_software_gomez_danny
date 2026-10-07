@@ -1,0 +1,72 @@
+# ==========================================
+# Archivos de Pruebas (Jest, E2E y Cobertura)
+# ==========================================
+# Reportes de cobertura de código (Jest / Istanbul)
+/coverage
+/*.lcov
+.nyc_output
+
+# Reportes de pruebas E2E (Playwright, Cypress, etc.)
+/playwright-report
+/blob-report
+/test-results
+/cypress/videos
+/cypress/screenshots
+/cypress/downloads
+
+# Archivos de caché de testing
+.jest/
+.eslintcache
+
+# ==========================================
+# Entorno Node.js y Gestores de Paquetes
+# ==========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# ==========================================
+# React / Next.js / Compilación Frontend
+# ==========================================
+/build
+/dist
+/.next/
+/out
+
+# ==========================================
+# NestJS / TypeScript
+# ==========================================
+# Archivos y carpetas de salida de NestJS (nest build)
+/dist
+/dist-e2e
+*.tsbuildinfo
+
+# ==========================================
+# Variables de Entorno y Configuración Local
+# ==========================================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+!.env.example
+
+# ==========================================
+# Archivos del Sistema y Editores de Código
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
